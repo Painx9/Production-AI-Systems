@@ -1,0 +1,458 @@
+{
+  "dense_1000": {
+    "overall": {
+      "recall@10": 0.99,
+      "mrr": 0.8283,
+      "ndcg@10": 0.8671
+    },
+    "by_query_type": {
+      "fact_lookup": {
+        "recall@10": 1.0,
+        "mrr": 0.9301,
+        "ndcg@10": 0.9473
+      },
+      "legal_reasoning": {
+        "recall@10": 1.0,
+        "mrr": 0.849,
+        "ndcg@10": 0.8862
+      },
+      "cross_concept": {
+        "recall@10": 0.9697,
+        "mrr": 0.7026,
+        "ndcg@10": 0.7654
+      }
+    },
+    "by_category": {
+      "Unions": {
+        "recall@10": 1.0,
+        "mrr": 0.9205,
+        "ndcg@10": 0.9378
+      },
+      "Economic Activity": {
+        "recall@10": 1.0,
+        "mrr": 0.7628,
+        "ndcg@10": 0.8211
+      },
+      "Judicial Power": {
+        "recall@10": 0.9286,
+        "mrr": 0.8452,
+        "ndcg@10": 0.8665
+      },
+      "Interstate Relations": {
+        "recall@10": 1.0,
+        "mrr": 0.85,
+        "ndcg@10": 0.8861
+      },
+      "Criminal Procedure": {
+        "recall@10": 1.0,
+        "mrr": 0.8668,
+        "ndcg@10": 0.8969
+      },
+      "Civil Rights": {
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0
+      },
+      "First Amendment": {
+        "recall@10": 1.0,
+        "mrr": 0.8542,
+        "ndcg@10": 0.8859
+      },
+      "Due Process": {
+        "recall@10": 1.0,
+        "mrr": 0.7333,
+        "ndcg@10": 0.7956
+      },
+      "Federal Taxation": {
+        "recall@10": 1.0,
+        "mrr": 0.6667,
+        "ndcg@10": 0.75
+      },
+      "Privacy": {
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0
+      }
+    },
+    "num_failures": 1,
+    "failures": [
+      {
+        "eval_id": "eval_069",
+        "doc_id": "scotus_062",
+        "query_type": "cross_concept",
+        "category": "Judicial Power",
+        "query": "What jurisdictional rules apply when a statutory compensation claim involves out-of-state corporate defendants served across different counties within the forum state?",
+        "top_5_retrieved": [
+          "scotus_066",
+          "scotus_068",
+          "scotus_017",
+          "scotus_035",
+          "scotus_049"
+        ]
+      }
+    ],
+    "config": {
+      "name": "dense_1000",
+      "chunk_size": 1000,
+      "overlap": 150,
+      "mode": "dense_only"
+    },
+    "elapsed_seconds": 1.88
+  },
+  "hybrid_1000": {
+    "overall": {
+      "recall@10": 0.97,
+      "mrr": 0.8647,
+      "ndcg@10": 0.8909
+    },
+    "by_query_type": {
+      "fact_lookup": {
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0
+      },
+      "legal_reasoning": {
+        "recall@10": 1.0,
+        "mrr": 0.9152,
+        "ndcg@10": 0.9367
+      },
+      "cross_concept": {
+        "recall@10": 0.9091,
+        "mrr": 0.6748,
+        "ndcg@10": 0.7328
+      }
+    },
+    "by_category": {
+      "Unions": {
+        "recall@10": 1.0,
+        "mrr": 0.9545,
+        "ndcg@10": 0.9664
+      },
+      "Economic Activity": {
+        "recall@10": 0.973,
+        "mrr": 0.8342,
+        "ndcg@10": 0.8692
+      },
+      "Judicial Power": {
+        "recall@10": 0.9286,
+        "mrr": 0.8929,
+        "ndcg@10": 0.9022
+      },
+      "Interstate Relations": {
+        "recall@10": 1.0,
+        "mrr": 0.725,
+        "ndcg@10": 0.7893
+      },
+      "Criminal Procedure": {
+        "recall@10": 0.9412,
+        "mrr": 0.9118,
+        "ndcg@10": 0.9195
+      },
+      "Civil Rights": {
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0
+      },
+      "First Amendment": {
+        "recall@10": 1.0,
+        "mrr": 0.8571,
+        "ndcg@10": 0.8889
+      },
+      "Due Process": {
+        "recall@10": 1.0,
+        "mrr": 0.6111,
+        "ndcg@10": 0.7103
+      },
+      "Federal Taxation": {
+        "recall@10": 1.0,
+        "mrr": 0.75,
+        "ndcg@10": 0.8155
+      },
+      "Privacy": {
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0
+      }
+    },
+    "num_failures": 3,
+    "failures": [
+      {
+        "eval_id": "eval_030",
+        "doc_id": "scotus_027",
+        "query_type": "cross_concept",
+        "category": "Economic Activity",
+        "query": "What judicial decisions and statutory provisions did the lower tribunal rely upon when determining regulatory jurisdiction over regional commerce?",
+        "top_5_retrieved": [
+          "scotus_064",
+          "scotus_034",
+          "scotus_074",
+          "scotus_066",
+          "scotus_073"
+        ]
+      },
+      {
+        "eval_id": "eval_069",
+        "doc_id": "scotus_062",
+        "query_type": "cross_concept",
+        "category": "Judicial Power",
+        "query": "What jurisdictional rules apply when a statutory compensation claim involves out-of-state corporate defendants served across different counties within the forum state?",
+        "top_5_retrieved": [
+          "scotus_066",
+          "scotus_017",
+          "scotus_002",
+          "scotus_014",
+          "scotus_059"
+        ]
+      },
+      {
+        "eval_id": "eval_087",
+        "doc_id": "scotus_012",
+        "query_type": "cross_concept",
+        "category": "Criminal Procedure",
+        "query": "Under what circumstances can a federal appellate court review conflicting interpretations of price control regulations in criminal prosecutions?",
+        "top_5_retrieved": [
+          "scotus_025",
+          "scotus_039",
+          "scotus_061",
+          "scotus_027",
+          "scotus_059"
+        ]
+      }
+    ],
+    "config": {
+      "name": "hybrid_1000",
+      "chunk_size": 1000,
+      "overlap": 150,
+      "mode": "hybrid"
+    },
+    "elapsed_seconds": 3.46
+  },
+  "hybrid_rerank_1000": {
+    "overall": {
+      "recall@10": 0.98,
+      "mrr": 0.9182,
+      "ndcg@10": 0.9334
+    },
+    "by_query_type": {
+      "fact_lookup": {
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0
+      },
+      "legal_reasoning": {
+        "recall@10": 1.0,
+        "mrr": 0.9848,
+        "ndcg@10": 0.9888
+      },
+      "cross_concept": {
+        "recall@10": 0.9394,
+        "mrr": 0.7672,
+        "ndcg@10": 0.8093
+      }
+    },
+    "by_category": {
+      "Unions": {
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0
+      },
+      "Economic Activity": {
+        "recall@10": 0.973,
+        "mrr": 0.9228,
+        "ndcg@10": 0.935
+      },
+      "Judicial Power": {
+        "recall@10": 0.9286,
+        "mrr": 0.881,
+        "ndcg@10": 0.8929
+      },
+      "Interstate Relations": {
+        "recall@10": 1.0,
+        "mrr": 0.8,
+        "ndcg@10": 0.8524
+      },
+      "Criminal Procedure": {
+        "recall@10": 1.0,
+        "mrr": 0.8941,
+        "ndcg@10": 0.9205
+      },
+      "Civil Rights": {
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0
+      },
+      "First Amendment": {
+        "recall@10": 1.0,
+        "mrr": 0.8571,
+        "ndcg@10": 0.8889
+      },
+      "Due Process": {
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0
+      },
+      "Federal Taxation": {
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0
+      },
+      "Privacy": {
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0
+      }
+    },
+    "num_failures": 2,
+    "failures": [
+      {
+        "eval_id": "eval_030",
+        "doc_id": "scotus_027",
+        "query_type": "cross_concept",
+        "category": "Economic Activity",
+        "query": "What judicial decisions and statutory provisions did the lower tribunal rely upon when determining regulatory jurisdiction over regional commerce?",
+        "top_5_retrieved": [
+          "scotus_066",
+          "scotus_048",
+          "scotus_034",
+          "scotus_074",
+          "scotus_071"
+        ]
+      },
+      {
+        "eval_id": "eval_069",
+        "doc_id": "scotus_062",
+        "query_type": "cross_concept",
+        "category": "Judicial Power",
+        "query": "What jurisdictional rules apply when a statutory compensation claim involves out-of-state corporate defendants served across different counties within the forum state?",
+        "top_5_retrieved": [
+          "scotus_066",
+          "scotus_068",
+          "scotus_071",
+          "scotus_014",
+          "scotus_067"
+        ]
+      }
+    ],
+    "config": {
+      "name": "hybrid_rerank_1000",
+      "chunk_size": 1000,
+      "overlap": 150,
+      "mode": "hybrid_rerank"
+    },
+    "elapsed_seconds": 66.69
+  },
+  "hybrid_rerank_1600": {
+    "overall": {
+      "recall@10": 0.98,
+      "mrr": 0.8848,
+      "ndcg@10": 0.9086
+    },
+    "by_query_type": {
+      "fact_lookup": {
+        "recall@10": 1.0,
+        "mrr": 0.9485,
+        "ndcg@10": 0.9615
+      },
+      "legal_reasoning": {
+        "recall@10": 1.0,
+        "mrr": 0.9545,
+        "ndcg@10": 0.9664
+      },
+      "cross_concept": {
+        "recall@10": 0.9394,
+        "mrr": 0.7493,
+        "ndcg@10": 0.7962
+      }
+    },
+    "by_category": {
+      "Unions": {
+        "recall@10": 1.0,
+        "mrr": 0.9545,
+        "ndcg@10": 0.9664
+      },
+      "Economic Activity": {
+        "recall@10": 0.973,
+        "mrr": 0.8581,
+        "ndcg@10": 0.8878
+      },
+      "Judicial Power": {
+        "recall@10": 0.9286,
+        "mrr": 0.8452,
+        "ndcg@10": 0.8665
+      },
+      "Interstate Relations": {
+        "recall@10": 1.0,
+        "mrr": 0.8667,
+        "ndcg@10": 0.9
+      },
+      "Criminal Procedure": {
+        "recall@10": 1.0,
+        "mrr": 0.9069,
+        "ndcg@10": 0.9286
+      },
+      "Civil Rights": {
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0
+      },
+      "First Amendment": {
+        "recall@10": 1.0,
+        "mrr": 0.8571,
+        "ndcg@10": 0.8889
+      },
+      "Due Process": {
+        "recall@10": 1.0,
+        "mrr": 0.8333,
+        "ndcg@10": 0.877
+      },
+      "Federal Taxation": {
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0
+      },
+      "Privacy": {
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0
+      }
+    },
+    "num_failures": 2,
+    "failures": [
+      {
+        "eval_id": "eval_030",
+        "doc_id": "scotus_027",
+        "query_type": "cross_concept",
+        "category": "Economic Activity",
+        "query": "What judicial decisions and statutory provisions did the lower tribunal rely upon when determining regulatory jurisdiction over regional commerce?",
+        "top_5_retrieved": [
+          "scotus_071",
+          "scotus_034",
+          "scotus_064",
+          "scotus_058",
+          "scotus_066"
+        ]
+      },
+      {
+        "eval_id": "eval_069",
+        "doc_id": "scotus_062",
+        "query_type": "cross_concept",
+        "category": "Judicial Power",
+        "query": "What jurisdictional rules apply when a statutory compensation claim involves out-of-state corporate defendants served across different counties within the forum state?",
+        "top_5_retrieved": [
+          "scotus_068",
+          "scotus_066",
+          "scotus_014",
+          "scotus_006",
+          "scotus_067"
+        ]
+      }
+    ],
+    "config": {
+      "name": "hybrid_rerank_1600",
+      "chunk_size": 1600,
+      "overlap": 200,
+      "mode": "hybrid_rerank"
+    },
+    "elapsed_seconds": 95.71
+  }
+}

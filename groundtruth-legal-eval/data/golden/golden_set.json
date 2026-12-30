@@ -1,0 +1,1002 @@
+[
+  {
+    "eval_id": "eval_001",
+    "doc_id": "scotus_078",
+    "category": "Unions",
+    "query_type": "fact_lookup",
+    "query": "Does occasional and isolated supervision by an operating engineer satisfy the regular and customary supervision requirement under sections 541.1(A) and (B)?",
+    "ground_truth_passage": "14 An independent examination of the record confirms the Court of Appeals' conclusions. It discloses that on one or two occasions an operating engineer tried to give orders to firemen or coal passers in the boiler room, but in each instance those men refused to follow them and took their orders solely from Latteman. This falls far short at least of the regular and customary supervision required by §§ 541.1(A) and (B) of the controlling regulations to make the exemption operative.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_002",
+    "doc_id": "scotus_018",
+    "category": "Economic Activity",
+    "query_type": "legal_reasoning",
+    "query": "Why must a handler exhaust administrative remedies before the Secretary of Agriculture before resisting an enforcement claim in court?",
+    "ground_truth_passage": "4 Thus the question before us is whether a handler may resist a claim against him by the Secretary of Agriculture, made according to the procedure defined in the Act, without previously having sought to challenge the claim in a proceeding, also defined in the Act, before the Secretary of Agriculture. The answer is found on a fair reading of the Agricultural Marketing Agreement Act in the context of its purposes and of the scheme designed by Congress for their realization.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_003",
+    "doc_id": "scotus_006",
+    "category": "Economic Activity",
+    "query_type": "cross_concept",
+    "query": "Does applying a general state commerce tax to petroleum extracted locally and subsequently shipped to foreign markets violate the constitutional prohibition against levies on outbound shipments?",
+    "ground_truth_passage": "39 Richfield Oil Corporation, while doing business in California, sold oil extracted from California soil. Its purchaser bought the oil to transport and use abroad. California, like many other states, raises a large proportion of its revenue by a generally applied tax on sales.1 The Court holds that application of the California sales tax to this transaction is a 'tax on exports' and therefore violates Article 1, Section 10, Clause 2 of the Federal Constitution. I cannot agree.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_004",
+    "doc_id": "scotus_052",
+    "category": "Judicial Power",
+    "query_type": "fact_lookup",
+    "query": "In the North Carolina litigation involving Bullington and Angel, what specific ground did Angel use in his demurrer to resist the deficiency judgment?",
+    "ground_truth_passage": "7 3. For purposes of res judicata, the significance of what a court says it decides is controlled by the issues that were open for decision. What were the issues in the North Carolina litigation? Bullington sought a deficiency judgment. Angel, by demurrer, resisted on the ground that a North Carolina statute precluded a deficiency judgment. The North Carolina Supreme Court, reversing the trial court, found the North Carolina statute a bar to such a suit. It said that",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_005",
+    "doc_id": "scotus_038",
+    "category": "Judicial Power",
+    "query_type": "legal_reasoning",
+    "query": "Under what legal principles can a federal district court issue a mandatory injunction to compel the issuance of an honorable military discharge?",
+    "ground_truth_passage": "1 On October 28, 1944, respondent brought this action in the United States District Court for the District of Columbia against the then Secretary of War and Adjutant General of the Army.1 He prayed for a judgment declaring that he had served in the United States Army from November 11, 1918 (Armistice Day) until November 14, 1918, and that for this service he was entitled to a certificate of honorable discharge from the Army, instead of the certificate of 'Discharge from the Draft' which had been issued to him. He also prayed for a mandatory injunction to compel issuance to him of a certificate of honorable discharge from the Army.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_006",
+    "doc_id": "scotus_073",
+    "category": "Unions",
+    "query_type": "cross_concept",
+    "query": "How do courts interpret the statutory exemptions of federal wage and hour legislation compared to its overarching remedial provisions?",
+    "ground_truth_passage": "64 Nothing in the Motor Carrier Act forbids or inhibits the operation of § 7 of the Fair Labor Standards Act. The latter statute, it has been held repeatedly, is to be broadly and liberally applied, in order to achieve its prime objects of distributing and raising standards of employment and living.1 The Act however contains certain exempting provisions, which are to be narrowly construed in the light of and in order to accomplish the same statutory purposes.2",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_007",
+    "doc_id": "scotus_039",
+    "category": "Judicial Power",
+    "query_type": "fact_lookup",
+    "query": "Under what standards did the Administrator and the Emergency Court of Appeals determine whether a person is considered 'subject to' an order?",
+    "ground_truth_passage": "7 Thus it appears that the Administrator and the Emergency Court of Appeals have determined that the question of whether a person is 'subject to' the order is dependent to some extent upon whether the order immediately, substantially and adversely affects him, as well as whether the order requires or prohibits action by him. Under these standards we think the tenants here were 'subject to' the order.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_008",
+    "doc_id": "scotus_020",
+    "category": "Unions",
+    "query_type": "legal_reasoning",
+    "query": "Why did the court decline to address whether the employer waived its right to challenge the ballot?",
+    "ground_truth_passage": "17 Since we rest our decision solely on the propriety of the Board's policy against post-election challenges, it is unnecessary to discuss the effect to be given by the Board to the regional director's ruling that the respondent waived its right to challenge Mrs. Kane's vote or the effect to be given to the terms of the consent election agreement apart from the general policy.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_009",
+    "doc_id": "scotus_071",
+    "category": "Interstate Relations",
+    "query_type": "cross_concept",
+    "query": "How do jurisdictional conflicts between state courts regarding child custody affect successive legal proceedings and parental rights?",
+    "ground_truth_passage": "20 I am not sure but that the effect of the decision may be that the mother, once the child has been returned to Florida,4 will then be able to secure another decree there nullifying the father's rights of visitation and custody given by the New York decree,5 or that in such an event he might lawfully repeat the abduction and secure restoration of those rights in New York. If so, the effect of the decision may be to set up an unseemly litigious competition between the states and their respective courts as well as between parents. Sometime, somehow, there should be an end to litigation in such matters.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_010",
+    "doc_id": "scotus_029",
+    "category": "Economic Activity",
+    "query_type": "fact_lookup",
+    "query": "What are the specific statutory grounds under Section 5495 of the Ohio General Code for imposing a franchise tax on foreign corporations?",
+    "ground_truth_passage": "2 Section 5495 of the Ohio Gen.Code provides that each foreign corporation authorized to do business in the State must pay a tax or fee for the 'privilege of doing business' or 'owning or using a part or all of its capital or property' or 'holding a certificate * * * authorizing it to do business in this state'. It is not denied that appellant owed a franchise tax under this section for it held a certificate to do business in Ohio during all the years in question. It also owned and operated two large factories at Springfield, Ohio, which produced millions of dollars worth of goods. And it operated four branch selling establishments associated with four warehouses, and fourteen retail stores, all located at various places in Ohio, which stored and sold goods produced at the Ohio factory.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_011",
+    "doc_id": "scotus_039",
+    "category": "Judicial Power",
+    "query_type": "legal_reasoning",
+    "query": "Why does the Emergency Court of Appeals have jurisdiction to review tenants' protests against administrative orders despite limited judicial review?",
+    "ground_truth_passage": "10 This situation is altogether different, in terms of administrative complications and the impact of the order on the individual, from one in which a consumer member of the public wishes to attack a general price-fixing regulation which will require him to pay higher prices, or even a tenant to pay higher rent. For this reason, the legislative history relied on by the Administrator, thought to indicate a purpose not to make such general price-fixing orders open to widespread challenge, has no relevancy here. While the scope of judicial review authorized by the Act is a limited one, Illinois Packing Co. v. Snyder, supra, 151 F.2d at page 339, we think that these tenants were entitled to have their protest considered by the Administrator and that the Emergency Court of Appeals has jurisdiction of their complaint.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_012",
+    "doc_id": "scotus_059",
+    "category": "Criminal Procedure",
+    "query_type": "cross_concept",
+    "query": "Can individuals be convicted of criminal contempt for violating a judicial directive that is subsequently determined to be completely invalid?",
+    "ground_truth_passage": "131 Since in my view the restraining order and the temporary injunction in this case are void and without effect, there remains for me only the contention that the defendants are guilty of criminal contempt for having willfully ignored the void restraining order. It is said that the District Court had the power to preserve existing conditions while it was determining its own authority to grant injunctive relief; hence the defendants acted at their own peril in disobeying the restraining order. Eloquent pleas are made for the supremacy of the judiciary over the individual and the requirement that a person obey court orders until they are reversed by orderly and proper proceedings. Heavy emphasis is placed upon United States v. Shipp, 203 U.S. 563, 27 S.Ct. 165, 51 L.Ed. 319, 8 Ann.Cas. 265.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_013",
+    "doc_id": "scotus_010",
+    "category": "Economic Activity",
+    "query_type": "fact_lookup",
+    "query": "What specific authority does Section 115 of Chapter X grant to a court regarding debtor property receiverships?",
+    "ground_truth_passage": "8 Section 115 of Chapter X, 11 U.S.C. § 515, 11 U.S.C.A. § 515, authorizes a Chapter X court to exercise 'all the powers, not inconsistent with the provisions of this chapter, which a court of the United States would have if it had appointed a receiver in equity of the property of the debtor * *.' Former § 77B of the Bankruptcy Act, 48 Stat. 912 and § 77, sub. a, 11 U.S.C. § 205, sub. a, 11 U.S.C.A. § 205, sub. a (Railroad Reorganization) contain similar provisions.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_014",
+    "doc_id": "scotus_053",
+    "category": "Civil Rights",
+    "query_type": "legal_reasoning",
+    "query": "Why did the 1875 survey by Miller establish a boundary line significantly south of the treaty's true description?",
+    "ground_truth_passage": "3 As a result of misunderstandings in 1869 and 1874 between the Utes and white settlers to the north as to the true location of the northern treaty boundary, a survey was made in 1875 by one Miller. Miller's instructions, however, required him to stake out a line which he admitted to the local Indian agent and to the Utes themselves to be fifteen to eighteen miles south of the true boundary described in the treaty. If Miller's line had been correct, it would have excluded from the 1868 reservation the fertile White River Valley, and would have also excluded the agency buildings which had been erected there.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_015",
+    "doc_id": "scotus_019",
+    "category": "First Amendment",
+    "query_type": "cross_concept",
+    "query": "Under what circumstances may a federal appellate court order the discharge of an individual from military detention via habeas corpus?",
+    "ground_truth_passage": "1 This is a companion case to Eagles v. Samuels, 329 U.S. 304, 67 S.Ct. 313. Certiorari also brings it here from the Third Circuit Court of Appeals. That court followed the same procedure here as it did in Samuels' case; it reversed the District Court which had dismissed the writ of habeas corpus brought on behalf of Horozitz, and remanded the cause to the District Court with directions to discharge him from military custody. United States ex rel. Samuels v. Pearson, 3 Cir., 151 F.2d 801.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_016",
+    "doc_id": "scotus_024",
+    "category": "Criminal Procedure",
+    "query_type": "fact_lookup",
+    "query": "Under the concurrent sentence doctrine, if a defendant receives concurrent sentences on multiple counts, is it necessary to review all convictions if one is valid?",
+    "ground_truth_passage": "4 Sheridan was sentenced to five years' imprisonment on each count, the sentences to run concurrently. Hence, if the conviction on any is valid, it is unnecessary to consider the convictions on the other two. Hirabayashi v. United States, 320 U.S. 81, 85, 63 S.Ct. 1375, 1378, 87 L.Ed. 1774; Pinkerton v. United States, 328 U.S. 640, n. 1, 66 S.Ct. 1180. Accordingly, for the purposes of this decision it may be taken that only the convictions on counts one and two are in issue.4",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_017",
+    "doc_id": "scotus_064",
+    "category": "Economic Activity",
+    "query_type": "legal_reasoning",
+    "query": "How did the court determine that state taxation of interstate commerce violated the dormant Commerce Clause across various historical precedents?",
+    "ground_truth_passage": "6 Fargo v. Michigan, 121 U.S. 230, 7 S.Ct. 857, 30 L.Ed. 888; Ratterman v. Western Union Telegraph Co., 127 U.S. 411, 428, 8 S.Ct. 1127, 1132, 32 L.Ed. 229; Leloup v. Port of Mobile, 127 U.S. 640, 8 S.Ct. 1380, 32 L.Ed. 311; Western Union Telegraph Co. v. Alabama, 132 U.S. 472, 10 S.Ct. 161, 33 L.Ed. 409; Galveston, Harrisburg & San Antonio R. Co. v. Texas, 210 U.S. 217, 28 S.Ct. 638, 52 L.Ed. 1031; Meyer v. Wells, Fargo & Co., 223 U.S. 298, 300, 32 S.Ct. 218, 219, 56 L.Ed. 445; Minnesota Rate Cases (Simpson v. Shepard), 230 U.S. 352, 400, 33 S.Ct. 729, 740, 57 L.Ed. 1511, 48 L.R.A., N.S., 1151, Ann.Cas.1916A, 18; Crew Levick Co. v. Pennsylvania, 245 U.S. 292, 295, 38 S.Ct. 126, 127, 62 L.Ed. 295; Fisher's Blend Station v. Tax Commission, 297 U.S. 650, 655, 56 S.Ct. 608, 610, 80 L.Ed. 956; Adams Mfg. Co. v. Storen, 304 U.S. 307, 312, 58 S.Ct. 913, 916, 82 L.Ed. 1365; Freeman v. Hewit, supra.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_018",
+    "doc_id": "scotus_024",
+    "category": "Criminal Procedure",
+    "query_type": "cross_concept",
+    "query": "How do federal courts distinguish statutory interpretations of fraudulent intent in interstate check transport cases from established precedents like Kann?",
+    "ground_truth_passage": "20 This is enough to distinguish the Kann case. But we think, in addition, we would be altogether unjustified to rewrite the words 'with unlawful or fraudulent intent' to mean 'for the purpose of executing such scheme or artifice' in the sense of aiding to secure possession of the proceeds of the checks irrevocably, which was the meaning given that phrase in the Kann decision. Apart from the absence here of irrevocability in the legal sense, to do this would be to disregard what we think was Congress' clear purpose to make amended § 3, like the section in its original form, a means of apprehension and of punishment substantially, though not strictly in the legal sense, for past crimes of the sort specified in situations where interstate commerce was used as a method of defeating the state's exercise of those functions.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_019",
+    "doc_id": "scotus_064",
+    "category": "Economic Activity",
+    "query_type": "fact_lookup",
+    "query": "Does an unapportioned state tax measured by gross volume of interstate commerce violate the commerce clause by imposing multiple burdens?",
+    "ground_truth_passage": "21 'Here the tax, measured by the entire volume of the interstate commerce in which appellant participates, is not apportioned to its activities within the state. If Washington is free to exact such a tax, other states to which the commerce extends may, with equal right, lay a tax similarly measured for the privilege of conducting within their respective territorial limits the activities there which contribute to the service. The present tax, though nominally local, thus in its practical operation discriminates against interstate commerce, since it imposes upon it, merely because interstate commerce is being done, the risk of a multiple burden to which local commerce is not exposed.'",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_020",
+    "doc_id": "scotus_072",
+    "category": "Criminal Procedure",
+    "query_type": "legal_reasoning",
+    "query": "How can a father's natural act of sheltering his son be prosecuted as treason when it aids a saboteur?",
+    "ground_truth_passage": "42 The indictment alleged that petitioner committed an overt act of treason by sheltering and harboring his son for those six days. Concededly, this was a natural act for a father to perform; it is consistent with parental devotion for a father to shelter his son, especially when the son ordinarily lives with the father. But the Court says that the jury might find, under appropriate instructions, that petitioner provided this shelter, not merely as an act of an indulgent father toward a disloyal son, but as an act designed to injure the United States. A saboteur must be lodged in a safe place if his mission is to be effected and the jury might well find that petitioner lodged his son for that purpose.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_021",
+    "doc_id": "scotus_011",
+    "category": "Due Process",
+    "query_type": "cross_concept",
+    "query": "How does congressional intent regarding administrative delegation influence the breadth of discretionary authority granted to federal agents for location selection?",
+    "ground_truth_passage": "5 Noth ng has been found in the legislative history of these Acts to indicate that Congress intended to give its agents less than the fullest possible authority of Congress in selecting cities and sites. See H.R. Rep. No. 132, especially minority views at pp. 6, 7, 10, and H.R. Rep. No. 1223, 69th Cong., 1st Sess.; S. Rep. No. 197, 69th Cong., 1st Sess.; 67 Cong.Rec. 4023—4028, 8356, 8357, 8359, 8494, 8567.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_022",
+    "doc_id": "scotus_079",
+    "category": "Judicial Power",
+    "query_type": "fact_lookup",
+    "query": "Under what conditions are petitioners entitled to possession of stock shares when public officers act in excess of their authority?",
+    "ground_truth_passage": "11 It is in the latter category that the pleadings have cast this case. That is to say, if the allegations of the petition are true, the shares of stock never were property of the United States and are being wrongfully withheld by petitioners who acted in excess of their authority as public officers. If ownership of the shares is in the United States, suit to recover them would of course be a suit against the United States. But if it is decided on the merits either that the contract was illegal or that respondents are pledgors, they are entitled to possession of the shares as against petitioners, though, as we have said, the judgment would not be res judicata as against the United States. See United States v. Lee, supra, 106 U.S. at page 222, 1 S.Ct. at page 262, 27 L.Ed. 171.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_023",
+    "doc_id": "scotus_076",
+    "category": "Criminal Procedure",
+    "query_type": "legal_reasoning",
+    "query": "Under what legal standards may a court combine civil and criminal contempt proceedings to impose both penalties without violating procedural rules?",
+    "ground_truth_passage": "27 If in that case a single mixed proceeding could suffice without regard to the requirements of Rule 42(b) and the Gompers line of decisions concerning procedures to be followed in instituting and conducting contempt proceedings, for the imposition of both civil and criminal penalties, I see no valid reason why the same thing could not be done in this cause or why both the criminal fine imposed by the District Court and the civil relief given by the Circuit Court of Appeals should not be allowed to stand.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_024",
+    "doc_id": "scotus_067",
+    "category": "Economic Activity",
+    "query_type": "cross_concept",
+    "query": "Does receiving compensation during the exact moment of an industrial injury determine whether the incident occurred during professional duties?",
+    "ground_truth_passage": "6 'Nor is it ('in the course of employment') limited to the time for which wages are paid. Indeed the fact that the workman is paid wages for the time when the accident occurs is of little, if any, importance.' Bohlen, 'A Problem in the Drafting of Workmen's Compensation Acts.' 25 Harv.L.Rev. 328, 401, 402. Turner Day & Woolworth Handle Co. v. Pennington, 250 Ky. 433, 63 S.W.2d 490.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_025",
+    "doc_id": "scotus_051",
+    "category": "Criminal Procedure",
+    "query_type": "fact_lookup",
+    "query": "In Ex parte Lange, why was the defendant's plea of double punishment sustained after he paid his fine?",
+    "ground_truth_passage": "2 In Ex parte Lange, 18 Wall. 163, 21 L.Ed. 872, relied on by petitioner here, the defendant had been sentenced to fine and imprisonment for violation of a statute which authorized a sentence only of fine or imprisonment. Since he had paid his fine and therefore suffered punishment under a valid sentence, it was held that his sentence had been 'executed by full satisfaction of one of the alternative penalties of the law * * *.' Murphy v. Commonwealth of Massachusetts, supra, 177 U.S. at page 160, 20 S.Ct. at page 641, 44 L.Ed. 711. Therefore, Lange's plea, that the trial court could not correct the sentenc without causing him to suffer double punishment, was sustained. Cf. In re Bradley, 318 U.S. 50, 63 S.Ct. 470, 87 L.Ed. 500. But here the petitioner had not suffered any lawful punishment until the court had announced the full mandatory sentence of imprisonment and fine.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_026",
+    "doc_id": "scotus_017",
+    "category": "Economic Activity",
+    "query_type": "legal_reasoning",
+    "query": "Why is the direct incidence of a state tax or regulation no longer considered sufficient by itself to invalidate state legislation?",
+    "ground_truth_passage": "26 The fact is that 'direct incidence' of a state tax or regulation, apart from the presence of such a factor, has long since been discarded as being in itself sufficient to outlaw state legislation. 'Local' regulations, under the Cooley formula, bear directly on the commerce itself.14 But they are not outlawed for that reason. Calling them 'incidental,' where this is done, does not make them 'indirect,' except in judicial perspective. Police regulations bear no more indirectly or remotely upon the interstate commerce which must observe them than upon the local commerce falling equally within their incidence.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_027",
+    "doc_id": "scotus_000",
+    "category": "Economic Activity",
+    "query_type": "cross_concept",
+    "query": "Does an interstate pipeline transporting solely a corporation's proprietary goods across multiple states fall under federal regulatory jurisdiction?",
+    "ground_truth_passage": "2 Champlin owns and operates a line of six-inch pipe 516 miles in length lying in five states. Originating at Champlin's Enid, Oklahoma refinery, it crosses Kansas, Nebraska, a part of South Dakota, and ends in Iowa. It is used only to convey the company's own refinery products to its own terminal stations at Hutchinson, Kansas; Superior, Nebraska, and Rock Rapids, Iowa, at each of which the line connects with storage facilities from which deliveries are made.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_028",
+    "doc_id": "scotus_025",
+    "category": "Economic Activity",
+    "query_type": "fact_lookup",
+    "query": "Does the unenforceability of a price-fixing agreement in a patent license invalidate the integrated royalty payment obligation?",
+    "ground_truth_passage": "8 If the question of severability, urged by the petitioner here, were a new one, we should again arrive at the conclusion we reached in the Sola case. Metallic's obligation to pay the royalties and its agreement to sell at prices fixed by Katzinger constituted an integrated consideration for the license grant. Consequently, when one part of the consideration is unenforceable because in violation of law, its integrated companion must go with it. See Hazelton v. Sheckels, 202 U.S. 71, 78, 26 S.Ct. 567, 50 L.Ed. 939, 6 Ann.Cas. 217. Moreover, solicitude for the interest of the public fostered by freedom from invalid patents and from restraints of trade, which has been manifest by the line of decisions of which the Scott Paper Co. and Sola cases are two of the latest examples, requires that there should be no departure from the guiding principles they announced.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_029",
+    "doc_id": "scotus_065",
+    "category": "Unions",
+    "query_type": "legal_reasoning",
+    "query": "Under what statutory authority does the Board determine the appropriate bargaining unit for employees?",
+    "ground_truth_passage": "8 Section 9(b) of the Act provides: 'The Board shall decide in each case whether, in order to insure to employees the full benefit of their right to self-organization and to collective bargaining, and otherwise to effectuate the policies * * * of this act, the unit appropriate for the purposes of collective bargaining shall be the employer unit, craft unit, plant unit, or subdivision thereof.'",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_030",
+    "doc_id": "scotus_027",
+    "category": "Economic Activity",
+    "query_type": "cross_concept",
+    "query": "What judicial decisions and statutory provisions did the lower tribunal rely upon when determining regulatory jurisdiction over regional commerce?",
+    "ground_truth_passage": "2 The District Court cited the following authorities to support its position: Art. 911b, Rev.Stat. of Tex.; Gene al Order No. 1, R.R.Comm. of Tex., Aug. 22, 1931; Texas Steel Co. v. Ft. Worth & Denver C. Ry. Co., 120 Tex. 597, 40 S.W.2d 78; Greer v. Railroad Commission of Texas, Tex.Civ.App., 117 S.W.2d 142; St. Louis, I.M. & S.R. Co. v. Landa & Storey, Tex.Civ.App., 187 S.W. 358; Railroad Commission of Texas v. Uvalde Construction Co., Tex.Civ.App., 49 S.W.2d 1113; Alpha Petroleum Co. v. Terrell, 122 Tex. 257, 59 S.W.2d 364; Mingus v. Wadley, 115 Tex. 551, 285 S.W. 1084. It also cited the following federal cases: Burford v. Sun Oil Co., 319 U.S. 315, 63 S.Ct. 1098, 87 L.Ed. 1424; United Fuel Gas Co. v. Railroad Commission of Kentucky, 278 U.S. 300, 49 S.Ct. 150, 73 L.Ed. 390.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_031",
+    "doc_id": "scotus_045",
+    "category": "Criminal Procedure",
+    "query_type": "fact_lookup",
+    "query": "Did the Supreme Court of Michigan affirm the trial court's denial of the petitioner's delayed motion for a new trial?",
+    "ground_truth_passage": "1 In conformity with Michigan procedure, petitioner moved for leave to file a delayed motion for new trial in the court in which he had been convicted of first degree murder. Serious impairment of his constitutional rights at the arraignment and trial were asserted as grounds for the motion. The trial court denied the motion, and the Supreme Court of Michigan on appeal affirmed that ruling. 313 Mich. 548, 21 N.E.2d 849. We granted certiorari because of the importance of the constitutional issues presented. 329 U.S. 702, 67 S.Ct. 110.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_032",
+    "doc_id": "scotus_022",
+    "category": "First Amendment",
+    "query_type": "legal_reasoning",
+    "query": "Under what legal reasoning are Jehovah's Witnesses who claim ministerial exemption classified as conscientious objectors instead under the Act?",
+    "ground_truth_passage": "5 * Both petitioners are Jehovah's Witnesses. Each has claimed consistently since the time of his registration that he is a minister of religion and therefore exempt from training and service under the Act.5 Each was denied this classification (IV-D), being classified instead as a conscientious objector (IV-E).6 Administrative appeals were exhausted. Pursuant to the classifications given and the applicable statutory provisions and regulations, Dodez and Gibson were assigned to work of national importance and ordered to report for such work at designated camps.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_033",
+    "doc_id": "scotus_049",
+    "category": "Judicial Power",
+    "query_type": "cross_concept",
+    "query": "Under what conditions can management legally restrict organizational advocacy among staff members while they are off the clock on company grounds?",
+    "ground_truth_passage": "29 In labor-management relationships, it has been recognized by this Court that circumstances might justify the prohibition by employers of union activity by employees on the employer's property, even though carried out during nonworking hours. Republic Aviation Corp. v. National Labor Relations Board, 324 U.S. 793, 803, 65 S.Ct. 982, 988, 89 L.Ed. 1372, 157 A.L.R. 1081.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_034",
+    "doc_id": "scotus_009",
+    "category": "Criminal Procedure",
+    "query_type": "fact_lookup",
+    "query": "What specific political affiliation disclosures were required of aliens registering under the Alien Registration Act of 1940?",
+    "ground_truth_passage": "1 The Alien Registration Act of 1940, 54 Stat. 670, 8 U.S.C. § 451 et seq., 8 U.S.C.A. § 451 et seq., required aliens, with certain exceptions, to register pursuant to regulations of the Commissioner of Immigration and Naturalization.1 Among the disclosures required was whether during the preceding five years th alien had been 'affiliated with or active in (a member of, official of, a worker for) organizations, devoted in whole or in part to influencing or furthering the political activities, public relations, or public policy of a foreign government.'2",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_035",
+    "doc_id": "scotus_054",
+    "category": "Unions",
+    "query_type": "legal_reasoning",
+    "query": "Why did the court determine that individuals undergoing training for firemen, brakemen, and switchmen positions do not qualify as employees under the Fair Labor Standards Act?",
+    "ground_truth_passage": "3 The sole ground for denying relief as to the persons training to become firemen, brakemen, and switchmen was that they were not employees. The findings of fact here as to be training of these trainees are in all relevant respects practically identical with the findings of fact in Walling v. Portland Terminal Company, 330 U.S. 148, 67 S.Ct. 639, this day decided. These findings of fact are not challenged. For the reasons set out in that opinion we hold that the Circuit Court of Appeals was not in error in holding that the persons receiving training in order to become qualified for employment as firemen, brakemen, and switchmen, are not employees within the meaning of the Fair Labor Standards Act.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_036",
+    "doc_id": "scotus_048",
+    "category": "First Amendment",
+    "query_type": "cross_concept",
+    "query": "Under what circumstances does a state government possess the legal capacity to challenge federal funding restrictions based on constitutional grounds?",
+    "ground_truth_passage": "10 First. The Government's first contention is that the petitioner, the State of Oklahoma, has no standing to attack the constitutionality of § 12. It is argued that the state has no legal capacity to question the manner in which the United States limits the appropriation of funds through § 12(a); that § 12(b) is merely procedural to assure that the statutory requirem nts are observed and that § 12(c) is a safeguard against the exercise of arbitrary power by the Commission, not a permission to wage an attack on the entire arrangement.2",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_037",
+    "doc_id": "scotus_019",
+    "category": "First Amendment",
+    "query_type": "fact_lookup",
+    "query": "What action did the local board and the board of appeal take after being advised that Horowitz's interview panel was composed solely of laymen?",
+    "ground_truth_passage": "7 On two subsequent occasions Horowitz asked that his classification be reopened and submitted additional evidence. The board was unpersuaded and refused to reopen the classification. The office of the city director advised the boards that the panel which interviewed Horowitz had been composed solely of laymen and that if by virtue of that fact the board of appeal desired to reconsider the case, to inform the office. Both the local board and the board of appeal replied that there was no oc asion for reopening the classification. The board of appeal stated that it had 'once again unanimously agreed that the registrant's status does not warrant a IV—D classification.' Early in 1945 Horowitz was inducted into the Army.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_038",
+    "doc_id": "scotus_025",
+    "category": "Economic Activity",
+    "query_type": "legal_reasoning",
+    "query": "Why does a licensee's prior suggestion of an illegal price-fixing provision fail to bar its challenge to patent validity?",
+    "ground_truth_passage": "9 The royalties here claimed accrued, if they accrued at all, prior to the time the license agreement terminated. Consequently, the fact of subsequent termination does not free the promise to pay royalties from the taint of the price-fixing provision. Nor does the fact, if it be a fact, that Metallic itself suggested the price-fixing provision, bar Metallic's challenge to the patent's validity. For the contract was still illegal, whoever suggested it, so that there is no less reason for leaving the way open to challenge the patent as a service to the public interest than if Katzinger had suggested price-fixing. Finally, Metallic's specific contract not to challenge the validity of Katzinger's patent can no more override congressional policy than can an implied estoppel. See Scott Paper Co. v. Marcalus Mfg. Co., supra, 326 U.S. at page 257, 66 S.Ct. at page 105, and cases cited.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_039",
+    "doc_id": "scotus_076",
+    "category": "Criminal Procedure",
+    "query_type": "cross_concept",
+    "query": "What are the appellate review standards and permissible remedies when a lower court improperly assesses a punitive penalty instead of coercing compliance?",
+    "ground_truth_passage": "2 That was on July 2, 1945. On September 24, 1945, the Commission filed a notice of appeal in the District Court and subsequently a statement of points challenging as error the action of the District Court in imposing the $50.00 fine, instead of a remedial penalty calculated to make Young produce the documents. The Circuit Court of Appeals reversed, holding that the District Court erred in imposing the fine and directing that Young be ordered imprisoned until he produced the documents. 9 Cir., 157 F.2d 65. The case is here on a petition for a writ of certiorari filed by Penfield Co. and Young. Neither the District Court nor the Circuit Court of Appeals rendered judgment against Penfield. Nor is any relief sought by or against it here. Accordingly the writ is dismissed as to Penfield.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_040",
+    "doc_id": "scotus_023",
+    "category": "Federal Taxation",
+    "query_type": "fact_lookup",
+    "query": "What three elements must be definite for a federal tax lien to be considered choate at the crucial time?",
+    "ground_truth_passage": "29 The long established rule requires that the lien must be definite, and not merely ascertainable in the future by taking further steps, in at least three respects as of the crucial time. These are: (1) the identity of the lienor, United States v. Knott, 298 U.S. 544, 549, 551, 56 S.Ct. 902, 905, 80 L.Ed. 1321, 104 A.L.R. 741; (2) the amount of the lien, United States v. Waddill, Holland & Flinn Co., 323 U.S. 353, at page 357, 358, 65 S.Ct. 304, at page 307, 89 L.Ed. 294; and (3) the property to which it attaches, United States v. Waddill, Holland & Flinn Co., supra; United States v. State of Texas, supra; People of State of New York v. Maclay, supra. It is not enough that the lienor has power to bring these elements, or any of them, down from broad generality to the earth of specific identity.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_041",
+    "doc_id": "scotus_067",
+    "category": "Economic Activity",
+    "query_type": "legal_reasoning",
+    "query": "Why does the deputy commissioner have the authority to determine if an injury arose out of employment?",
+    "ground_truth_passage": "17 Our approach to that problem grows out of the provisions of the Long-shoremen's Act, as made applicable by the District of Columbia Act. Section 19(a) of the Longshoremen's Act provides for the filing of a 'claim for compensation' and specifies that 'the deputy commissioner shall have full power and authority to hear and determine all questions in respect of such claim.' Thus questions as to whether an injury arose out of and in the course of employment necessarily fall within the scope of the Deputy Commissioner's authority. Section 21(b) then provides that compensation orders may be suspended or set aside through injunction proceedings instituted in the federal district courts 'if not in accordance with law.'",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_042",
+    "doc_id": "scotus_013",
+    "category": "Economic Activity",
+    "query_type": "cross_concept",
+    "query": "What statutory authority governs license applications and potential permit revocation for broadcasting operations based on material misrepresentations?",
+    "ground_truth_passage": "5 The Act provides as to applications such as WOKO filed that 'All such applications shall set forth such facts as the Commission by regulation may prescribe as to the citizenship, character, and financial, technical, and other qualifications of the applicant to operate the station; the ownership and location of the proposed station * * * and such other information as it may require.' It requires such statements to be under oath or affirmation. 48 Stat. 1084, 47 U.S.C. § 308(b), 47 U.S.C.A. § 308(b). It provides, too, that any station license may be revoked for false statements in the application. 48 Stat. 1086, 47 U.S.C. § 312(a), 47 U.S.C.A. § 312(a).",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_043",
+    "doc_id": "scotus_046",
+    "category": "Economic Activity",
+    "query_type": "fact_lookup",
+    "query": "Did the respondent sign a statutory release that successfully extinguished their large outstanding indemnity land claims against the Government?",
+    "ground_truth_passage": "4 Shortly after passage of this Act respondent took advantage of it, and gave the Government a release framed substantially in the words of the statute.9 Its predecessor in interest had obtained a grant to lands in Arizona and New Mexico, under an Act of 1866 containing the usual governmental rate concession terms. 14 Stat. 292, 297.10 The 1866 Act had specifically recited that if the Government, because of prior settlement of part of the granted lands by homesteaders, could not give possession to some of the lands granted to the railroad, it could select, under the direction of the Secretary of the Interior, other public lands in lieu of them as an indemnity. Respondent had large outstanding claims against the Government for these 'indemnity' lands when it signed the release and concedes that the release extinguishes these claims.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_044",
+    "doc_id": "scotus_051",
+    "category": "Criminal Procedure",
+    "query_type": "legal_reasoning",
+    "query": "Why does criminal liability for aiding and abetting require the accessory to have a purposive attitude and seek to make the venture succeed?",
+    "ground_truth_passage": "1 Judge Learned Hand, after reviewing the various definitions of aiding and abetting, said: 'It will be observed that all these definitions have nothing whatever to do with the probability that the forbidden result would follow upon the accessory's conduct; and that they all demand that he in some sort associate himself with the venture, that he participate in it as in something that he wishes to bring about, that he seek by his action to make it succeed. All the words used—even the most colorless, 'abet'—carry an implication of purposive attitude towards it.' United States v. Peoni, 2 Cir., 100 F.2d 401, 402.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_045",
+    "doc_id": "scotus_037",
+    "category": "Interstate Relations",
+    "query_type": "cross_concept",
+    "query": "How do state and federal jurisdictions differ regarding the continuation of external litigation after the appointment of corporate receivers?",
+    "ground_truth_passage": "2 Attorney General v. Supreme Council, A.L.H., 196 Mass. 151, 159, 81 N.E. 966, 968 (receivership); Hackett v. Supreme Council American Legion of Honor, 206 Mass. 139, 142, 92 N.E. 133 (receivership). The Illinois rule announced in the instant case is likewise applicable in receivership proceedings. Evans v. Illinois Surety Co., 319 Ill. 105, 149 N.E. 802. Contra: Pringle v. Woolworth, 90 N.Y. 502 (receivership). The federal receivership rule permits continuance of suits in other courts at least where they were pending at the time of the appointment of the receiver. Riehle v. Margolies, supra. And see Chicago Title & Trust Co. v. Fox Theatres Corp., supra, and Dickinson v. Universal Service Stations, 9 Cir., 100 F.2d 753, 757, applying the Riehle ruling to a suit started in a state court after the receivership. For collection of cases see 96 A.L.R. 485.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_046",
+    "doc_id": "scotus_013",
+    "category": "Economic Activity",
+    "query_type": "fact_lookup",
+    "query": "Does the presence of innocent stockholders who lacked knowledge of deception immunize a corporation from the legal consequences of such actions?",
+    "ground_truth_passage": "7 We are told that stockholders owning slightly more than 50 per cent of the stock are not found to have had any part in or knowledge of the concealment or deception of the Commission. This may be a very proper consideration for the Commission in determining just and appropriate action. But as matter of law, the fact that there are innocent stockholders can not immunize the corporation from the consequences of such deception. If officers of the corporation by such mismanagement waste its assets, presumably the State law affords adequate remedies against the wrongdoers. But in this as in other matters, stockholders entrust their interests to their chosen officers and often suffer for their dereliction. Consequences of such acts cannot be escaped by a corporation merely because not all of its stockholders participated.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_047",
+    "doc_id": "scotus_005",
+    "category": "Economic Activity",
+    "query_type": "legal_reasoning",
+    "query": "Why did the Supreme Court determine that the lower court erred in finding the Government liable for a construction contract breach?",
+    "ground_truth_passage": "1 The Court of Claims rendered a judgment for the respondent and against the Government for an asserted breach of a construction contract. Ct.Cl., 63 F.Supp. 209, 215. We granted the Government's petition for certiorari which alleged that the Court of Claims' decision was in direct conflict with Crook v. United States, 270 U.S. 4, 46 S.Ct. 184, 70 L.Ed. 438 and United States v. Rice, 317 U.S. 61, 63 S.Ct. 120, 87 L.Ed. 53. We hold that the Government's contention is correct.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_048",
+    "doc_id": "scotus_049",
+    "category": "Judicial Power",
+    "query_type": "cross_concept",
+    "query": "Under what circumstances will courts refuse to grant declaratory judgments when traditional legal actions provide sufficient remedies?",
+    "ground_truth_passage": "3 Where the legal remedy is adequate, it may be the more appropriate one. Thus in Coffman v. Breeze Corporations, supra, declaratory relief was denied a licensor of a patent who sued his licensee for an adjudication that the Royalty Adjustment Act, 35 U.S.C.A. § 89 et seq., was unconstitutional since it appeared that a suit to recover royalties was an adequate legal remedy and that the constitutional issues could be litigated there.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_049",
+    "doc_id": "scotus_002",
+    "category": "Criminal Procedure",
+    "query_type": "fact_lookup",
+    "query": "Did the concurring opinion find any rational basis to distinguish the current petitioners' case from Caminetti v. United States?",
+    "ground_truth_passage": "15 I concur in the result. Differences have been urged in petitioners' behalf between these cases and Caminetti v. United States, 242 U.S. 470, 37 S.Ct. 192, 61 L.Ed. 442, L.R.A.1917F, 502, Ann.Cas.1917B, 1168.1 Notwithstanding them, in my opinion it would be impossible rationally to reverse the convictions, at the same time adhering to Caminetti and later decisions perpetuating its ruling.2",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_050",
+    "doc_id": "scotus_056",
+    "category": "Economic Activity",
+    "query_type": "legal_reasoning",
+    "query": "Why did the petitioner argue that the shipment of vessel and military equipment components fell into a different legal category?",
+    "ground_truth_passage": "13 But petitioner contends that, even if that is true, the construction of vessels or other military equipment or supplies is in a different category. It argues that none of the articles shipped in the present case was military or naval, since they were not furnished to the armed forces for their use. They were supplied, so the argument runs, for manufacture and construction which are civilian pursuits and which were here in fact performed by civilian contractors. Only the completed product, not the component elements, was, in that view, for military or naval use.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_051",
+    "doc_id": "scotus_017",
+    "category": "Economic Activity",
+    "query_type": "cross_concept",
+    "query": "How do courts evaluate whether state economic regulations or taxation measures unconstitutionally burden interstate commercial activity?",
+    "ground_truth_passage": "32 Judgments of this character and magnitude cannot be made by labels or formulae. They require much more than pointing to a word. It is for this reason that increasingly with the years emphasis has been placed upon practical consequences and effects, either actual or threatened, of questioned legislation to block or impede interstate commerce or place it at practical disadvantage with the local trade.23 Formulae and adjectives have been retained at times in intermixture with the effective practical considerations. But proportionately the stress upon them has been greatly reduced, until the present decision; and the trend of recent decisions to sustain state taxes formerly regarded as invalid has been due in large part to this fact.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_052",
+    "doc_id": "scotus_078",
+    "category": "Unions",
+    "query_type": "fact_lookup",
+    "query": "What statutory section did the respondent cite to allege that its uncompensated employees were exempt from the Fair Labor Standards Act?",
+    "ground_truth_passage": "1 In a complaint filed in the District Court, petitioner charged that respondent was violating the Fair Labor Standards Act1 by failing to pay some of its employees time and one-half for statutory overtime, as required by § 7(a) of the Act, and asked an injunction against continued violation. Respondent denied the charge, and separately alleged that any of its employees not compensated in accordance with the requirements of § 7(a) were exempt from the Act by § 13(a).",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_053",
+    "doc_id": "scotus_001",
+    "category": "Economic Activity",
+    "query_type": "legal_reasoning",
+    "query": "Why does the court distinguish the holding in Continental Paper Bag Co. v. Eastern Paper Bag Co. from the present patent infringement case?",
+    "ground_truth_passage": "21 It is urged that our conclusion is in conflict with the decision of Continental Paper Bag Co. v. Eastern Paper Bag Co., 210 U.S. 405, 28 S.Ct. 748, 52 L.Ed. 1122. In that case, however, the claims structurally described the physical and operating relationship of all the crucial parts of the novel combination.8 The court there decided only that there had been an infringement of this adequately described invention. That case is not authority for sustaining the claims before us which fail adequately to describe the alleged invention.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_054",
+    "doc_id": "scotus_074",
+    "category": "Economic Activity",
+    "query_type": "cross_concept",
+    "query": "What authority does the federal transport commission have to mandate pricing differences for combined aquatic and land shipping pathways?",
+    "ground_truth_passage": "18 In the Transportation Act of 1940, 54 Stat. 937 et seq., Congress authorized the Commission to establish through rates by water and rail carriers. It also said, 'In the case of a through route, where one of the carriers is a common carrier by water, the Commission shall prescribe such reasonable differentials as it may find to be justified between all-rail rates and the joint rates in connection with such common carrier by water.' § 307(d), 49 U.S.C.A. § 907(d). The Court reads this discretionary power out of the statute and holds that the Commission may not establish any differential other than that created by the carriers themselves; that is to say, the only permissible differential is the difference between barge rates and rail rates for the water leg of the through journey.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_055",
+    "doc_id": "scotus_032",
+    "category": "Criminal Procedure",
+    "query_type": "fact_lookup",
+    "query": "Does a subsequent death warrant violate the Fourteenth Amendment due process clause under unique circumstances?",
+    "ground_truth_passage": "29 On May 8, the death warrant was canceled, and the relator's execution has been stayed pending completion of these proceedings. The Governor proposes to issue another death warrant for the relator's electrocution and the relator now asks this Court to prevent it for the reason that, under the present unique circumstances, his electrocution will be so cruel and unusual as to violate the due process clause of the Fourteenth Amendment to the Constitution of the United States.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_056",
+    "doc_id": "scotus_071",
+    "category": "Interstate Relations",
+    "query_type": "legal_reasoning",
+    "query": "Why is a Florida court's authority to modify an out-of-state custody decree not strictly limited to subsequent changes in circumstance?",
+    "ground_truth_passage": "8 Commentators who have suggested that full faith and credit be given to custody decrees have assumed that such awards could be modified only on the basis of new facts occurring subsequent to the original custody decree. See, e.g., Effect of Custody Decree in a State Other Than Where Rendered (1933) 81 U.Pa.L.Rev. 970, 972. As the opinion of the Court points out the power of Florida to modify such a decree is not limited to change of circumstance. See also note 1.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_057",
+    "doc_id": "scotus_072",
+    "category": "Criminal Procedure",
+    "query_type": "cross_concept",
+    "query": "Does a general verdict of guilt fail when multiple distinct actions are grouped into a single indictment count and one action is legally insufficient?",
+    "ground_truth_passage": "37 Petitioner was charged with having committed three general types of overt acts of treason: (1) Harboring and sheltering his son; (2) assisting his son in obtaining reemployment; (3) accompanying and assisting his son in the purchase of an automobile. All of these alleged overt acts were contained in a single count of the indictment and the jury's verdict was a general one. The Court indicates that a fatal deficiency as to any of the alleged overt acts under such circumstances invalidates the conviction. Since the acts relating to the harboring and sheltering of petitioner's son did not, in my opinion, amount to overt acts of treason, I would accordingly reverse the judgment below, regardless of the sufficiency of the other acts.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_058",
+    "doc_id": "scotus_057",
+    "category": "Economic Activity",
+    "query_type": "fact_lookup",
+    "query": "Under what conditions is the United States entitled to secure land-grant deductions from the Atlantic Coast Line?",
+    "ground_truth_passage": "2 The points from which the phosphate was moved by the Atlantic Coast Line are also stations on the Seaboard Line. Hence the United States is entitled to secure land-grant deductions from the Atlantic Coast Line if the Seaboard would have been subject to land-grant rates on those articles. Since the land-grant rates were substantially lower than the commercial rates, roads which competed with the land-grant lines were unable to get the government business. For that reason they entered into equalization agreements. See Southern Ry. Co. v. United States, 322 U.S. 72, 73, 74, 64 S.Ct. 869, 870, 871, 88 L.Ed. 1144.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_059",
+    "doc_id": "scotus_057",
+    "category": "Economic Activity",
+    "query_type": "legal_reasoning",
+    "query": "Why did the court conclude that the statutory exception in Section 321(a) excludes civilian government employees engaged in wartime efforts?",
+    "ground_truth_passage": "11 In the third place, the exception in § 321(a) extends not only to the transportation of specified property for specified uses. It extends as well to 'the transportation of members of the military or naval forces of the United States (or property of such members) when such members are traveling on official duty * * *'. That clause plainly does not include the multitude of civilians employed by the Gove nment during the war and exclusively engaged in furthering the war effort, whether they be lend-lease officials or others.13 Thus, the entire except clause contained in § 321(a) will receive a more harmonious construction if the scope of 'military or naval' is less broadly construed, so as to be more consonant with the restrictive sense in which it is obviously used in the personnel portion of the clause.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_060",
+    "doc_id": "scotus_053",
+    "category": "Civil Rights",
+    "query_type": "cross_concept",
+    "query": "What legal authority established the territorial boundaries for the indigenous reservation expansion in nineteenth century Colorado?",
+    "ground_truth_passage": "1 The Executive Order of November 22, 1875, 1 Kappler, Indian Affairs, Laws and Treaties, p. 834 (1904) is as follows: 'It is hereby ordered that the tract of country in the Territory of Colorado lying within the following-described boundaries, viz: Commencing at the northeast corner of the present Ute Indian Reservation, as defined in the treaty of March 2, 1868 (Stats. at Large, vol. 15, p. 619); thence running north on the 107th degree of longitude to the first standard parallel north; thence west on said first standard parallel to the boundary line between Colorado and Utah; thence south with said boundary to the northwest corner of the Ute Indian Reservation; thence east with the north boundary of the said reservation to the place of beginning, be, and the same hereby is, withdrawn from sale and set apart for the use of the several tribes of Ute Indians, as an addition to the present reservation in said Territory.'",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_061",
+    "doc_id": "scotus_032",
+    "category": "Criminal Procedure",
+    "query_type": "fact_lookup",
+    "query": "Does the capital punishment statute authorize the delayed or repeated application of electric current?",
+    "ground_truth_passage": "36 It does not provide for electrocution by interrupted or repeated applications of electric current at intervals of several days or even minutes. It does not provide for the application of electric current of an intensity less than that sufficient to cause death. It prescribes expressly and solely for the application of a current of sufficient intensity to cause death and for the continuance of that application until death results. Prescribing capital punishment, it should be construed strictly. There can be no implied provision for a second, third or multiple application of the current. There is no statutory or judicial precedent upholding a delayed process of electrocution.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_062",
+    "doc_id": "scotus_042",
+    "category": "Economic Activity",
+    "query_type": "legal_reasoning",
+    "query": "Why did the appellate court excuse the petitioner from further contract performance after invalidating the improvement patent assignment provision?",
+    "ground_truth_passage": "2 Petitioner joined issue and filed a counterclaim asking that the improvement patents be assigned, that the agreement be held terminated and that respondent be enjoined from using the original or improvement patents. The District Court dismissed the complaint, declared the agreement terminated and ordered respondent to assign the petitioner the improvement patents. The Circuit Court of Appeals, on reversing, held not only that the provision for the assignment of the improvement patents was unlawful but also that petitioner was excused from any further performance because respondent had repudiated its agreement to assign those patents. It remanded the cause to the District Court to determine whether petitioner was entitled to restitution.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_063",
+    "doc_id": "scotus_062",
+    "category": "Judicial Power",
+    "query_type": "cross_concept",
+    "query": "How do statutory limitations on weekly compensation interact with overall monetary caps in employee survivor benefit determinations?",
+    "ground_truth_passage": "1 Death benefits are provided in the amount of 60% of the average weekly wages of the employee (as computed in accordance with Tenn.Code § 6852(c)), but payments may not exceed $18 per week, nor continue for more than 400 weeks. § 6880; § 6883(17). In addition there is a ceiling of $5,000 on total benefits exclusive of burial and certain other expenses. § 6881. See Haynes v. Columbia Pictures Corp., 178 Tenn. 648, 162 S.W.2d 383. The complaint alleged that 60% of the average weekly wages for the statutory period would exceed $5,000.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_064",
+    "doc_id": "scotus_065",
+    "category": "Unions",
+    "query_type": "fact_lookup",
+    "query": "According to the court, what specific evil at which the Act was aimed led to strikes and industrial strife?",
+    "ground_truth_passage": "26 Third. The evil at which the Act was aimed was the failure or refusal of industry to recognize the right of workingmen to bargain collectively. In § 1 of the Act Congress noted that such an attitude on the part of industry led 'to strikes and other forms of industrial strife or unrest' so as to burden or obstruct interstate commerce. We know from the history of that decade that the frustrated efforts of workingmen, of laborers, to organize led to strikes, strife, and unrest. But we are pointed to no instances where foremen were striking; nor are we advised that managers, superintendents, or vice-presidents were doing so.6",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_065",
+    "doc_id": "scotus_050",
+    "category": "First Amendment",
+    "query_type": "legal_reasoning",
+    "query": "Why must the word religion be interpreted to have the exact same scope and meaning under both the Establishment and Free Exercise Clauses?",
+    "ground_truth_passage": "63 'Religion' appears only once in the Amendment. But the word governs two prohibitions and governs them alike. It does not have two meanings, one narrow to forbid 'an establishment' and another, much broader, for securing 'the free exercise thereof.' 'Thereof' brings down 'religion' with its entire and exact content, no more and no less, from the first into the second guaranty, so that Congress and now the states are as broadly restricted concerning the one as they are regarding the other.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_066",
+    "doc_id": "scotus_012",
+    "category": "Criminal Procedure",
+    "query_type": "cross_concept",
+    "query": "What specific mental state must be proven regarding price limits to establish a criminal conviction for exceeding statutory pricing maximums?",
+    "ground_truth_passage": "4 The District Court charged the jury that 'before you can find him guilty, there must have been in his mind an intention not to set a price and then have it adjusted afterwards according to the truth of the situation, but an intent to fix this price and charge it and get away with it—an intent to commit the crime, the formation of a purpose in his mind when he did this thing, to get more money for that paper than the ceiling price established by law.'4 The court also charged that there could be no conviction if Bruno did not sell the waste paper 'with the intent of receiving higher than ceiling price, and did not actually receive higher than ceiling price'.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_067",
+    "doc_id": "scotus_041",
+    "category": "Economic Activity",
+    "query_type": "fact_lookup",
+    "query": "Under the Federal Employers Liability Act, what was the stated reason for the Nebraska Supreme Court reversing the $10,000 jury verdict in favor of the injured engine foreman?",
+    "ground_truth_passage": "1 Petitioner was crushed between a moving railroad car and a building while working for respondent railroad as an engine foreman in charge of a switching crew. Damages for personal injuries were sought in a Nebraska state court under the Federal Employers Liability Act, 35 Stat. 65, as amended, 45 U.S.C. § 51 et seq., 45 U.S.C.A. § 51 et seq. Judgment was rendered for petitioner on a jury verdict for $10,000, but on appeal the state Supreme Court reversed for insufficiency of evidence to show negligence, and ordered the complaint dismissed. 146 Neb. 397, 19 N.W.2d 641; 22 N.W.2d 305. We granted certiorari because of an appa ent conflict between that decision and Lavender v. Kurn, 327 U.S. 645, 66 S.Ct. 740.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_068",
+    "doc_id": "scotus_070",
+    "category": "Interstate Relations",
+    "query_type": "legal_reasoning",
+    "query": "Why did the employer object to the jurisdiction of the Wisconsin Industrial Commission for an injury sustained during out-of-state employment?",
+    "ground_truth_passage": "2 The facts are undisputed. Leo Thomas Kopp worked as a bricklayer for E. E. McCartin. Both were residents of Illinois. Pursuant to a contract made in Illinois, Kopp worked for McCartin on a building job in Wisconsin. He drove back and forth between his home in Illinois and his work in Wisconsin. While thus employed in Wisconsin, Kopp suffered an injury to his left eye. On June 7, 1943, he filed an application for adjustment of claim with the Industrial Commission of Wisconsin. McCartin and his insurance carrier entered an objection to the jurisdiction of the Wisconsin Commission to hear the claim. Then on July 20, 1943, Kopp filed an application for adjustment of claim with the Industrial Commission of Illinois, in which the general nature of the dispute was given as 'Whether Illinois or Wisconsin has jurisdiction in my case.'",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_069",
+    "doc_id": "scotus_062",
+    "category": "Judicial Power",
+    "query_type": "cross_concept",
+    "query": "What jurisdictional rules apply when a statutory compensation claim involves out-of-state corporate defendants served across different counties within the forum state?",
+    "ground_truth_passage": "1 This action for death benefits under the Workmen's Compensation Law of Tennessee (Tenn. Code Ann.1934, § 6851 et seq.) was commenced in 1945 by plaintiff-respondent in the Chancery Court of Hawkins County, Tennessee. The defendants-petitioners are the former employer of her deceased husband and the employer's insurance carrier. Service was had on the insurance carrier in Hawkins County, and on the employer in Knox County. Respondent is a citizen of Tennessee, the employer is a North Carolina corporation, and the insurance carrier is a Connecticut corporation. The complaint alleged that respondent's husband died as the result of an accident occurring in the course of his employment. Burial expenses plus benefits in the amount of $5,000, the maximum under the Tennessee statute,1 were sought on behalf of respondent and her two minor children, aged twelve and fifteen.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_070",
+    "doc_id": "scotus_034",
+    "category": "Judicial Power",
+    "query_type": "fact_lookup",
+    "query": "Under Myers v. Bethlehem Shipbuilding Corporation, when is judicial guidance justified to determine agency jurisdiction if administrative boards are hopelessly divided?",
+    "ground_truth_passage": "7 In other instances, we have left of the problem of jurisdiction to be determined in the first instance by the administrative agency. Myers v. Bethlehem Shipbuilding Corporation, 303 U.S. 41, 58 S.Ct. 459, 82 L.Ed. 638. But here both the First and the Fourth Divisions of the Board, due to the evenly-matched membership of railroad and labor representatives, appear hopelessly divided on the jurisdictional issue, making a determination impossible. Judicial guidance at this stage is justified as long as such a condition exists.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_071",
+    "doc_id": "scotus_036",
+    "category": "Economic Activity",
+    "query_type": "legal_reasoning",
+    "query": "Why did the respondent begin operating the hotel properties under the assigned lease terms starting in January 1931?",
+    "ground_truth_passage": "4 The lease was assigned to a corporation and a hotel and other buildings were subsequently erected. Through a series of events which need not be detailed here, the respondent took over the leasehold and the hotel properties in 1930 with the approval of the Superintendent of the Military Academy. Respondent began operating the hotel on January 1, 1931, and continued under the terms of the lease until March 10, 1943.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_072",
+    "doc_id": "scotus_044",
+    "category": "Economic Activity",
+    "query_type": "cross_concept",
+    "query": "Under what circumstances can a government entity be deemed to have waived objections to corporate standing after prolonged litigation and payment issuance?",
+    "ground_truth_passage": "6 Rayon #2 and its liquidating directors and trustees claim that the date of April 19, 1941, has no relevance whatever to the claim of Rayon #1. See footnote 5. And they claim that this date has no proper relation to the Nyrayco claim since the Government made no objection to Nyrayco's capacity to sue until several years after the decisions of the Customs Court and after checks in its name had been drawn by the Government.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_073",
+    "doc_id": "scotus_045",
+    "category": "Criminal Procedure",
+    "query_type": "fact_lookup",
+    "query": "Was a seventeen-year-old defendant deprived of Fourteenth Amendment rights when facing serious charges without counsel or being apprised of plea consequences?",
+    "ground_truth_passage": "4 Here a seventeen year old defendant confronted by a serious and complicated criminal charge, was hurried through unfamiliar legal proceedings without a word being said in his defense. At no time was assistance of counsel offered or mentioned to him, nor was he apprised of the consequences of his plea. Under the holdings of this Court, petitioner was deprived of rights essential to a fair hearing under the Federal Constitution. Amend. 14. Powell v. State of Alabama, 1932, 287 U.S. 45, 53 S.Ct. 55, 77 L.Ed. 158, 84 A.L.R. 527; Williams v. Kaiser, 1945, 323 U.S. 471, 65 S.Ct. 363, 89 L.Ed. 398; Tompkins v. State of Missouri, 323 U.S. 485, 65 S.Ct. 370, 89 L.Ed. 407; White v. Ragen, 1945, 324 U.S. 760, 65 S.Ct. 978, 89 L.Ed. 1348; Hawk v. Olson, supra. See Betts v. Brady, 1942, 316 U.S. 455, 62 S.Ct. 1252, 86 L.Ed. 1595.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_074",
+    "doc_id": "scotus_007",
+    "category": "Civil Rights",
+    "query_type": "legal_reasoning",
+    "query": "How do federal statutory requirements regarding juror qualifications incorporate state standards while restricting disqualifications based on race or political affiliation?",
+    "ground_truth_passage": "4 Congress has provided that jurors in a federal court shall have the same qualifications as those of the highest court of law in the State. Judicial Code § 275, 28 U.S. 338; Criminal Code § 37, 18 U.S.C. § 88, C. § 411, 28 .S.C.A. § 411. This provision applies to grand as well as petit juries.2 Congress also has prohibited disqualification of citizens from jury service 'on account of race, color, or previous condition of servitude.'3 It has required that jurors shall be chosen 'without reference to party affiliations'.4 It has provided that jurors shall be returned from such parts of the district as the court may direct 'so as to be most favorable to an impartial trial, and so as not to incur an unnecessary expense, or unduly burden the citizens of any part of the district'.5 None of the specific exemptions6 which it has created is along the lines of sex.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_075",
+    "doc_id": "scotus_060",
+    "category": "Unions",
+    "query_type": "cross_concept",
+    "query": "How does legislative history define union agent authorization when determining organizational liability under federal labor legislation?",
+    "ground_truth_passage": "9 The legislative history makes the intended meaning of the word 'authorization,' we think, almost equally clear. The rule of liability for acts of an agent within the scope of his authority, based on the Danbury Hatters Case, was urged as an argument against the language of § 6.15 When the Senate Committee on the Judiciary reported the bill, it dealt with this contention.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_076",
+    "doc_id": "scotus_066",
+    "category": "Judicial Power",
+    "query_type": "fact_lookup",
+    "query": "What level of proof is required to overcome the presumption that the venue statute controls the place of trial?",
+    "ground_truth_passage": "33 When there is no showing of interference with corporate administration, the party seeking dismissal is forced to depend upon what 'will best serve the convenience of the parties and the ends of justice.' This, we think, requires strong and clear proof to overcome the presumption that the place of trial is controlled by the venue statute. Mere inconvenience is not enough.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_077",
+    "doc_id": "scotus_054",
+    "category": "Unions",
+    "query_type": "legal_reasoning",
+    "query": "Why did the appellate court affirm the denial of the injunction regarding the trainee workers despite not deciding whether they were covered employees?",
+    "ground_truth_passage": "2 The finding of the District Court that the railroad had been complying with the Act in good faith in its business relations with the trainee clerks, stenographers, etc. is not challenged. No argument is here made that this is not adequate support for denial of the relief granted as to this second group. Under these circumstances, we affirm the court's action in denying an injunction to enjoin violations of the Act as to these trainees. We therefore do not reach the question as to whether this group as a whole or any of the persons in it were or were not employees under the Act.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_078",
+    "doc_id": "scotus_043",
+    "category": "Due Process",
+    "query_type": "cross_concept",
+    "query": "How do constitutional protections regarding property takings establish the requirement for adequate compensation?",
+    "ground_truth_passage": "4 Seaboard Air Line Ry. Co. v. United States, 261 U.S. 299, 306, 43 S.Ct. 354, 356, 67 L.Ed. 664; Shoshone Tribe of Indians v. United States, 299 U.S. 476, 496, 497, 57 S.Ct. 244, 251, 81 L.Ed. 360; Jacobs v. United States, 290 U.S. 13, 16, 17, 54 S.Ct. 26, 27, 28, 78 L.Ed. 142, 96 A.L.R. 1; United States v. Klamath and Moadoc Tribes, 304 U.S. 119, 123, 58 S.Ct. 799, 801, 82 L.Ed. 1219.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_079",
+    "doc_id": "scotus_003",
+    "category": "Civil Rights",
+    "query_type": "fact_lookup",
+    "query": "What type of Indian land occupancy grants a right of occupancy that cannot be taken without compensation?",
+    "ground_truth_passage": "33 The character of Indian occupancy of tribal lands is at least of two kinds: first, occupancy as aborigines until that occupancy is interrupted by governmental order; and, second, occupancy when by an act of Congress they are given a definite area as a place upon which to live. When Indians receive recognition of their right to occupy lands by act of Congress, they have a right of occupancy which cannot be taken from them without compensation.3 But by the other type of occupancy, it may be called Indian title, the Indians get no right to continue to occupy the lands; and any interference with their occupancy by the United States has not heretofore given rise to any right of compensation, legal or equitable.4",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_080",
+    "doc_id": "scotus_030",
+    "category": "Economic Activity",
+    "query_type": "legal_reasoning",
+    "query": "Why did the Interstate Commerce Act allow certain water carriers to continue operations without demonstrating public convenience and necessity?",
+    "ground_truth_passage": "2 Part III of the Interstate Commerce Act, 54 Stat. 929, 49 U.S.C. § 901 et seq., 49 U.S.C.A. § 901 et seq., subjected water carriers to the jurisdiction of the Interstate Commerce Commission. Section 309(a) of that Act, 49 U.S.C.A. § 909(a), required them to obtain certificates of public convenience and necessity from the Commission. The same section contains a proviso commonly referred to as the grandfather clause. It provides that any water carrier, with an exception not here material, which was in bona fide operation as a common carrier by water on January 1, 1940, shall be entitled o a certificate to continue operations over the route or routes which it had been serving previous to that date without determination by the Commission of the question of public convenience and necessity.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_081",
+    "doc_id": "scotus_044",
+    "category": "Economic Activity",
+    "query_type": "cross_concept",
+    "query": "Under what circumstances can a federal court award interest against the government based purely on equitable principles of fairness rather than statutory authority?",
+    "ground_truth_passage": "11 The Court of Cla ms (64 F.Supp. 684, 687), without making a reference to § 177(a), sought to justify its award of interest on what it thought 'would be right or just.' It felt that the officials of the General Accounting Office had delayed too long in determining the ownership of the refund claims and that, at the very least, they could have suggested at an earlier date that a suit in the Court of Claims was necessary. Inasmuch as it was known since the time of the Customs Court's decisions in 1937 that the money did not belong to the Government, the Court of Claims believed that it was only fair that the true owners get interest from the time when all defects and uncertainties were removed in New York as to the capacity of dissolved corporations to maintain suits or to be sued.6",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_082",
+    "doc_id": "scotus_066",
+    "category": "Judicial Power",
+    "query_type": "fact_lookup",
+    "query": "Which Supreme Court decisions addressed forum non conveniens issues in the context of corporate derivative actions?",
+    "ground_truth_passage": "4 This case involves the special problems of forum non conveniens which inhere in derivative actions, and which have been little considered by this Court. Williams v. Green Bay & Western R.R., 326 U.S. 549, 66 S.Ct. 284, was not a derivative action brought in the right of a nominal defendant corporation. Rogers v. Guaranty Trust Co., 288 U.S. 123, 53 S.Ct. 295, 77 L.Ed. 652, 89 A.L.R. 720, was a derivative action, but that feature of the case was given almost no attention and the emphasis was entirely on the extent to which it involved inquiry into the 'internal affairs of a foreign corporation,' certainly not the most distinguishing feature of these actions.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_083",
+    "doc_id": "scotus_023",
+    "category": "Federal Taxation",
+    "query_type": "legal_reasoning",
+    "query": "Why did the court determine that failing to describe the lien-attached property in the petition does not invalidate enforcement proceedings?",
+    "ground_truth_passage": "15 Jones Ill.Stat.Ann. (1944) § 45.154(e), Smith-Hurd Stats. c. 48, § 243(e), provides for enforcement of the lien by judicial proceedings for foreclosure. The section states: 'In all such cases, it shall not be necessary that said petition describe the property to which said lien has attached'; and continues with the further language quoted in the text.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_084",
+    "doc_id": "scotus_028",
+    "category": "Economic Activity",
+    "query_type": "cross_concept",
+    "query": "Under what circumstances should the judiciary defer to the legislature regarding the modification of long-standing established intellectual property principles?",
+    "ground_truth_passage": "13 (5) If ever a doctrine has established itself as part of our law to be respected by the judiciary this is it. If it is to be changed, Congress is there to change it. Perhaps Congress will see fit to reexamine the doctrine in all its ramifications in the light of its history and the experience under it, and with due regard to all factors relevant to our patent system. We cannot do that. We can only adhere to the doctrine or overrule it. Until Congress does undo a principle so embedded in our law, we should leave it where we find it.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_085",
+    "doc_id": "scotus_050",
+    "category": "First Amendment",
+    "query_type": "fact_lookup",
+    "query": "Did the use of tax-raised funds to reimburse parents for sending children to parochial schools provide aid to religious instruction?",
+    "ground_truth_passage": "82 The funds used here were raised by taxation. The Court does not dispute nor could it that their use does in fact give aid and encouragement to religious instruction. It only concludes that this aid is not 'support' in law. But Madison and Jefferson were concerned with aid and support in fact not as a legal conclusion 'entangled in precedents.' Remonstrance, Par. 3. Here parents pay money to send their children to parochial schools and funds raised by taxation are used to reimburse them. This not only helps the children to get to school and the parents to send them. It aids them in a substantial way to get the very thing which they are sent to the particular school to secure, namely, religious training and teaching.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_086",
+    "doc_id": "scotus_006",
+    "category": "Economic Activity",
+    "query_type": "legal_reasoning",
+    "query": "Why is a state court's construction of a tax law not determinative of whether it violates a federal right?",
+    "ground_truth_passage": "28 That construction, being a matter of state law, is binding on us. But it is not determinative of the question whether the tax deprives the taxpayer of a federal right. That issue turns not on the characterization which the state has given the tax, but on its operation and effect. See St. Louis Southwestern R. Co. v. State of Arkansas, 235 U.S. 350, 362, 35 S.Ct. 99, 59 L.Ed. 265; Kansas City, Ft. S. & M.R. Co. v. Botkin, Secretary of State of Kansas, 240 U.S. 227, 231, 36 S.Ct. 261, 262, 60 L.Ed. 617.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_087",
+    "doc_id": "scotus_012",
+    "category": "Criminal Procedure",
+    "query_type": "cross_concept",
+    "query": "Under what circumstances can a federal appellate court review conflicting interpretations of price control regulations in criminal prosecutions?",
+    "ground_truth_passage": "1 Mr. Justice DOUGLAS delivered the opinion of the Court.DP A criminal information was brought against Bruno for having wilfully sold1 waste paper at prices higher than the ceilings established by Maximum Price Regulation 30.2 The information contained five counts, each count charging a sale of a carload lot in 1944 at prices above the established ceilings. The jury found Bruno guilty on all five counts. He was sentenced to imprisonment for six months and fined $500. The judgment of conviction was reversed by the Circuit Court of Appeals. 3 Cir., 153 F.2d 843. The case is here on a petition for a writ of certiorari which we granted because of an asserted conflict in principle between the decision below and United States ex rel. Bowles v. Seidmon, 154 F.2d 228, in the Seventh Circuit Court of Appeals.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_088",
+    "doc_id": "scotus_026",
+    "category": "Economic Activity",
+    "query_type": "fact_lookup",
+    "query": "Under what conditions may the Board of Governors of the Federal Reserve System allow exceptions pursuant to section 32?",
+    "ground_truth_passage": "2 Not material here is an exception 'in limited classes of cases in which the Board of Governors of the Federal Reserve System may allow such service by general regulations when in the judgment of the said Board it would not unduly influence the investment policies of such member bank or the advice it gives its customers regarding investments.' § 32.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_089",
+    "doc_id": "scotus_055",
+    "category": "Judicial Power",
+    "query_type": "legal_reasoning",
+    "query": "Why does a trial or appellate court retain the discretion to order a new trial rather than directing judgment?",
+    "ground_truth_passage": "4 The Advisory Committee on Rules for Civil Procedure in commenting on Rule 50(b) stated that 'A trial court or an appellate court in setting aside a verdict always has discretion, if justice requires it, to order a new trial, instead of directing the entry of judgment. Rule 50(b) states that the court on a motion for judgment notwithstanding the verdict 'may either order a new trial or direct the entry of judgment' for the moving party.' Report of Proposed Amendments to Rules of Civil Procedure (1946) 66. See also New York Symposium on Federal Rules (1938) 283 284. Compare March v. Philadelphia & West Chester Traction Co., 285 Pa. 413, 132 A. 355; Nadeau v. Maryland Casualty Co., 170 Minn. 326, 331, 212 N.W. 595; Anderson v. Newsome, 193 Minn. 157, 258 N.W. 157; Porsmer v. Davis, 152 Minn. 181, 188 N.W. 279; Jackson v. Hansard, 45 Wyo. 201, 218, 17 P.2d 659.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_090",
+    "doc_id": "scotus_077",
+    "category": "Unions",
+    "query_type": "cross_concept",
+    "query": "Does an appellate tribunal possess the procedural power to grant extensions for submitting appeal documentation independently of its local administrative rules?",
+    "ground_truth_passage": "7 The authority of a Judge of the Circuit Court of Appeals for the Second Circuit to extend the time for filing the record on appeal appears to be supported by Rule 15 of that court.10 That Rule, however, was not discussed by counsel and we sustain the action taken by the Circuit Court of Appeals under authority of Rule 73(a), even without reference to its own Rule 15.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_091",
+    "doc_id": "scotus_030",
+    "category": "Economic Activity",
+    "query_type": "fact_lookup",
+    "query": "What specific type of harbor facilities and vessels were constructed by the common carrier Seatrain for transporting goods?",
+    "ground_truth_passage": "1 Seatrain is and long has been a common carrier of goods by water. Its harbor facilities and vessels have been constructed to enable it to perform a distinctive type of water carriage. Loaded railroad cars can be hoisted and transported in its vessels, thereby eliminating such things as trouble, time and breakage, said to be incident to loading and unloading goods from railroad cars. See United States v. Pennsylvania R.R., 323 U.S. 612, 65 S.Ct. 471, 89 L.Ed. 499. Seatrain vessels also have tank space for carriage of liquid cargoes in bulk.1",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_092",
+    "doc_id": "scotus_047",
+    "category": "Economic Activity",
+    "query_type": "legal_reasoning",
+    "query": "Why did the court determine that a plenary re-examination of railroad reorganization proposals was unjustified based on the record?",
+    "ground_truth_passage": "17 Much of what we have ritten is directed at the suggestion that there should be a plenary re-examination of reorganization proposals for the Denver & Rio Grande. As to that suggestion, we are of the opinion that the record affirmatively shows a proper basis for the valuation and allocation of securities by the Commission, 328 U.S. 502, 503, 66 S.Ct. 1286, 1287, and that the record fails to show any sound basis for a re-examination on account of changed circumstances between May, 1941, and June 10, 1946.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_093",
+    "doc_id": "scotus_037",
+    "category": "Interstate Relations",
+    "query_type": "cross_concept",
+    "query": "How does the full faith and credit principle apply to a previously adjudicated out-of-state monetary claim during domestic insolvency distribution proceedings?",
+    "ground_truth_passage": "13 The single point of our decision is that the nature and amount of petitioner's claim has been conclusively determined by the Missouri judgment and may not be relitigated in the Illinois proceedings, it not appearing that the Missouri court lacked jurisdiction over either the parties or the subject matter. We do not suggest that petitioner by proving his claim in judgment form can gain a priority which he would not have had if he had to relitigate his claim in Illinois. And, as we have said, there is not involved in this case any rule of distribution which departs from the principle of parity as between Illinois creditors and creditors from other States. See Clark v. Williard, 294 U.S. 211, 55 S.Ct. 356, 79 L.Ed. 865, 98 A.L.R. 347; Blake v. McClung, supra.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_094",
+    "doc_id": "scotus_074",
+    "category": "Economic Activity",
+    "query_type": "fact_lookup",
+    "query": "Which specific geographic territory and starting shipping point are the primary focus of the grain rate controversy?",
+    "ground_truth_passage": "1 The eastern points are in New York and adjacent states and in New England. It is around shipments from Chicago to this territory that this rate controversy chiefly revolves. The proposed new rate increases also related to grain shipments from Chicago to the so-called central territory. The reasons supporting the conclusion we reach apply equally to the central territory increases, and consequently we need not treat them separately.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_095",
+    "doc_id": "scotus_008",
+    "category": "Unions",
+    "query_type": "legal_reasoning",
+    "query": "Why did the Referee determine that the statutory unemployment disqualification due to a labor dispute ceased to apply after specific deadlines?",
+    "ground_truth_passage": "6 In pursuance of the appeal provisions of the statute,4 respondents asked for a review of the examiner's determination. The Commission, in response to this application, appointed a Referee to pass on the disputed claims. The scope of the hearings was confined to the issue of whether the unemployment of the claimants was caused by the existence of a labor dispute. At the end of the proceedings, the Referee came to the conclusion that although there was a labor dispute in existence initially, the dispute was no longer 'in active progress' after the passing of the dates fixed by the companies for consummation of the working agreements. Consequently, the disqualification under § 5(d) with respect to each of the localities was held no longer to attach after the passage of the respective deadline dates.5",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_096",
+    "doc_id": "scotus_035",
+    "category": "Economic Activity",
+    "query_type": "cross_concept",
+    "query": "Does an appellate court properly decline to review a procedural issue when the appellant fails to state the point concisely as mandated by federal appellate rules?",
+    "ground_truth_passage": "8 Respondent also urges here, as it did in the Circuit Court of Appeals, that because the trial judge directed a verdict for it on the first count of the complaint, which charged a defect in the car, track or roadbed, the court was not justified in submitting to the jury the question of a defect in these respects under the second count. The Circuit Court held that this question was not properly raised before it because respondent had failed on appeal to make 'a concise statement' of the point as required by Rule 75(d) of the Federal Rules of Civil Procedure, 28 U.S.C.A. following section 723c. Respondent argues that the question was properly raised, though not specifically, by its general point that 'the doctrine of res ipsa loquitur is not applicable to the facts of this case.' We cannot hold that the Circuit Court erred when it refused to consider the question because of respondent's failure to comply with Rule 75(d).",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_097",
+    "doc_id": "scotus_014",
+    "category": "Judicial Power",
+    "query_type": "fact_lookup",
+    "query": "Did the Circuit Court of Appeals err by addressing the constitutionality of the Act and Order before deciding their applicability?",
+    "ground_truth_passage": "15 In the determination of this jurisdictional problem, we are of the opinion that the Circuit Court of Appeals erred. It assumed that this problem involved only the question of the constitutionality of the Act and Order. But the Act and Order whether or not constitutional, do not control the disposition of this case unless they were intended to apply to it. The question of their applicability is a non-constitutional question, the decision of which might have made unnecessary any consideration of constitutionality.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_098",
+    "doc_id": "scotus_031",
+    "category": "Privacy",
+    "query_type": "legal_reasoning",
+    "query": "Why did the tug owners refuse to summarize the survivor statements requested in the interrogatories?",
+    "ground_truth_passage": "7 The tug owners, through Fortenbaugh, answered all of the interrogatories except No. 38 and the supplemental ones just described. While admitting that statements of the survivors had been taken, they declined to summarize or set forth the contents. They did so on the ground that such requests called 'for privileged matter obtained in preparation for litigation' and constituted 'an attempt to obtain indirectly counsel's private files.' It was claimed that answering these requests 'would involve practically turning over not only the complete files, but also the telephone records and, almost, the thoughts of counsel.'",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_099",
+    "doc_id": "scotus_043",
+    "category": "Due Process",
+    "query_type": "cross_concept",
+    "query": "How is statutory interest calculated in eminent domain proceedings when the final compensation award exceeds the initial court deposit?",
+    "ground_truth_passage": "11 In these condemnation actions the agreed price, stated in the contracts, became the 'just compensation' of the Declaration of Taking Act and by that Act interest was due for such amount as had not been deposited with the trial court when the declaration was filed. Interest for the period between the declaration and the payment of the value into the trial court should be allowed on the amount by which the sum fixed in the final decree exceeded the sum deposited with the declaration of taking.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  },
+  {
+    "eval_id": "eval_100",
+    "doc_id": "scotus_018",
+    "category": "Economic Activity",
+    "query_type": "fact_lookup",
+    "query": "Under Sections 8a(6) and 8c(15) of the milk control statutory scheme, can a handler independently challenge the Secretary's order during a Government enforcement proceeding?",
+    "ground_truth_passage": "7 The procedure devised by Congress explicitly gave to an aggrieved handler an appropriate opportunity for the correction of errors or abuses by the agency charged with the intricate business of milk control. In addition, if the Secretary fails to make amends called for by law the handler may challenge the legality of the Secretary's ruling in court. Handlers are thus assured opportunity to establish claims of grievances while steps for the protection of the industry as a whole may go forward. Sections 8a(6) and 8c(15) thus form a complementary procedural scheme. Contrariwise, it would make for disharmony to extrapolate from these provisions of the statute the right to consider independently, in a proceeding by the Government for the enforcement of the Secretary's order, questions for which Congress explicitly furnished the handler an expert forum for contest with ultimate review by a district court.",
+    "human_verified": false,
+    "review_notes": "drafted_pending_human_review"
+  }
+]

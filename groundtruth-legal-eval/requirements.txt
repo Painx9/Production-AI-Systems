@@ -1,0 +1,10 @@
+datasets
+sentence-transformers
+rank-bm25
+qdrant-client
+google-genai
+pydantic
+pytest
+pandas
+numpy
+python-dotenv

@@ -1,0 +1,37 @@
+name: Groundtruth Regression Gate
+
+on:
+  pull_request:
+    paths:
+      - "groundtruth-legal-eval/**"
+  push:
+    branches: ["main"]
+    paths:
+      - "groundtruth-legal-eval/**"
+
+jobs:
+  eval-gate:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: groundtruth-legal-eval
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Download legal corpus (80 SCOTUS filings)
+        run: python src/ingest.py
+
+      - name: Run Groundtruth CI Regression Gate
+        run: python -m pytest -v -s
